@@ -1,4 +1,4 @@
-{% set version = "2.0.8" %}
+{% set version = "3.0.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/NACHO_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/NACHO/NACHO_{{ version }}.tar.gz
-  sha256: e7025eaa3d771ed5244565576f240f9ff16e3a45eaf598c7a8ba8d6aa3156f8c
+  sha256: 85ec1fc703bde7f27d3295626a565d63b8c99355d1b00e7a170de576bb744ad2
 
 build:
   number: 0
