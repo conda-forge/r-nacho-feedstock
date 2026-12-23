@@ -3,7 +3,7 @@
 
 package:
   name: r-nacho
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e7025eaa3d771ed5244565576f240f9ff16e3a45eaf598c7a8ba8d6aa3156f8c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
